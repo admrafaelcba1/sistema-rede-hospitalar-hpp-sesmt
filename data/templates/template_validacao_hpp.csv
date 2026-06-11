@@ -1,0 +1,2 @@
+﻿data_validacao,cnes,nome_hpp,municipio,regiao_saude,responsavel,funciona_24h,leitos_existentes,leitos_operacionais,equipe_medica_presente,equipe_enfermagem_presente,sala_estabilizacao,ambulancia,centro_cirurgico_ativo,parto,producao_media_mensal,custo_mensal_estimado,necessita_visita_tecnica,fonte,observacoes
+2026-02-01,8888888,HPP Exemplo,Município Exemplo,Região Exemplo,Responsável Exemplo,sim,20,12,parcial,sim,sim,sim,não,não,180,450000.0,sim,Formulário SES/MT,Exemplo

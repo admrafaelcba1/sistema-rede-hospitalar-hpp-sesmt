@@ -1,0 +1,2 @@
+﻿data_solicitacao,municipio_origem,regiao_origem,especialidade,procedimento,prioridade,status_solicitacao,dias_espera,unidade_referencia,municipio_referencia,fonte,observacoes
+2026-01-10,Município Origem,Região Exemplo,Cardiologia,Hemodinâmica,alta,aguardando,90,Hospital Referência,Cuiabá,Regulação SES,Exemplo

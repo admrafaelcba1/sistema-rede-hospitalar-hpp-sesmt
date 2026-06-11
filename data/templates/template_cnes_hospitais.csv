@@ -1,0 +1,2 @@
+﻿cnes,nome_unidade,municipio,regiao_saude,macrorregiao,endereco,latitude,longitude,tipo_unidade,natureza_gestao,perfil_assistencial,vocacao_atual,vocacao_proposta,situacao,fonte,competencia,observacoes
+9999999,Hospital Exemplo Regional,Município Exemplo,Região Exemplo,Macrorregião Exemplo,Endereço exemplo,-15.601,-56.097,hospital regional,estadual,"urgência, clínica, cirurgia",retaguarda regional,hospital regional resolutivo,ativo,CNES/validação SES,2026-01,Linha de exemplo; substituir por dados reais

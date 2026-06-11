@@ -1,0 +1,2 @@
+﻿competencia,aih,cnes,nome_unidade,municipio_ocorrencia,municipio_residencia,procedimento,grupo_procedimento,cid_principal,dias_permanencia,valor_aprovado,desfecho,carater_atendimento,fonte,observacoes
+2026-01,AIH_EXEMPLO,9999999,Hospital Exemplo Regional,Município Exemplo,Município Origem,Procedimento exemplo,Clínico,I64,5,2500.0,alta,urgência,SIH/SUS,Exemplo
